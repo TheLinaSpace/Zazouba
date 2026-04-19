@@ -1,0 +1,153 @@
+.card {
+  background: var(--warm-white);
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 48px rgba(61, 46, 31, 0.1);
+}
+
+.cover {
+  aspect-ratio: 1 / 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.art {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+  text-align: center;
+}
+
+.art h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.coverSub {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  margin-top: 12px;
+  opacity: 0.7;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.cover1 { background: linear-gradient(160deg, #2C2115 0%, #4A3728 100%); color: #F5EBDA; }
+.cover2 { background: linear-gradient(160deg, #1A3A2A 0%, #2D5A42 100%); color: #E8F0EB; }
+.cover3 { background: linear-gradient(160deg, #E8722A 0%, #D4611E 100%); color: #FFF5ED; }
+.cover4 { background: linear-gradient(160deg, #2A2A40 0%, #3D3D5C 100%); color: #E8E8F0; }
+.cover5 { background: linear-gradient(160deg, #5C2A2A 0%, #7A3D3D 100%); color: #F0E8E8; }
+.cover6 { background: linear-gradient(160deg, #3D2E1F 0%, #6B5744 100%); color: #F5EBDA; }
+
+.badge {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 100px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.badge_draft {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  backdrop-filter: blur(8px);
+}
+
+.badge_writing {
+  background: var(--orange);
+  color: white;
+}
+
+.badge_review {
+  background: #2D5A42;
+  color: #E8F0EB;
+}
+
+.info {
+  padding: 18px 20px;
+}
+
+.title {
+  font-family: 'Playfair Display', serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--brown);
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.genre {
+  font-size: 12px;
+  color: var(--brown-muted);
+  margin-bottom: 14px;
+}
+
+.progressRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.progressRow span {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--brown-light);
+}
+
+.progressBar {
+  height: 4px;
+  background: var(--cream-dark);
+  border-radius: 100px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: var(--orange);
+  border-radius: 100px;
+  transition: width 0.6s ease;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 12px;
+  font-size: 11px;
+  color: var(--brown-muted);
+}
+
+.metaItem {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.metaItem svg {
+  width: 12px;
+  height: 12px;
+}

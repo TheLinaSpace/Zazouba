@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "flare-dev": {
+      "source": "joshuaKnauber/flare-dev",
+      "sourceType": "github",
+      "computedHash": "6732c9fc2b3a3b08ee78a7009307a231e364081ad3b064ac3b4a76e9be18f240"
+    }
+  }
+}
